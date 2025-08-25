@@ -1,4 +1,3 @@
-# Geospatial
 
 ```python
 import polars as pl 
